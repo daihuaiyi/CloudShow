@@ -27,9 +27,9 @@ py -3 -m pip install -r requirements.txt
 
 ## 从采集软件保存点云
 
-在 SPADIS Demo 中连接设备后，点击 **Save** 保存当前点云。
+在 ADAPS SPADIS Demo 中连接设备后，点击 **Save** 保存当前点云。
 
-![在 SPADIS Demo 中点击 Save](screenshot/软件保存点云.png)
+![在 ADAPS SPADIS Demo 中点击 Save](screenshot/软件保存点云.png)
 
 ## 点云文件位置
 
