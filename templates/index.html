@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CloudShow</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <aside id="side">
+      <h1>CloudShow</h1>
+      <p class="sub">模组 / 场景点云</p>
+      <label class="field">模组
+        <select id="module"></select>
+      </label>
+      <label class="field">场景
+        <select id="scene"></select>
+      </label>
+      <label class="field">帧 <span id="stamp"></span>
+        <input id="frame" type="range" min="0" max="0" value="0" />
+      </label>
+      <label class="check"><input id="full-bounds" type="checkbox" /> 完整点云范围</label>
+      <button id="open-eval" type="button">量化评估</button>
+      <p id="side-status"></p>
+    </aside>
+    <main id="stage">
+      <div id="plot"></div>
+      <div id="marquee" class="hidden"></div>
+    </main>
+  </div>
+  <div id="mask" class="hidden">
+    <div id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <header>
+        <h2 id="dialog-title">量化评估</h2>
+        <button id="dialog-close" type="button">关闭</button>
+      </header>
+      <div id="dialog-body"></div>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

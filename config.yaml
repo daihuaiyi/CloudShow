@@ -1,0 +1,34 @@
+# CloudShow — 本地点云浏览与场景量化
+data_root: Data
+host: 127.0.0.1
+port: 8765
+max_points: 50000
+
+bounds_percentile_low: 2
+bounds_percentile_high: 98
+bounds_exclude_frame_span_ratio: 3.0
+
+plane_fit_angle:
+  enable: true
+
+ranging_accuracy:
+  enable: true
+  origin_m: [0, 0, 0]
+  min_frames: 10
+  ransac_thresh_m: 0.015
+  ransac_iterations: 300
+  min_inlier_ratio: 0.25
+  min_fit_points: 30
+  wave_x_pct: 1
+
+plane_bend:
+  enable: true
+  min_frames: 10
+  min_region_points: 30
+  ransac_thresh_m: 0.015
+  ransac_iterations: 300
+  min_inlier_ratio: 0.25
+  min_fit_points: 30
+
+target_composite:
+  enable: true
