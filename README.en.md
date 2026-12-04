@@ -65,6 +65,12 @@ py -3 app.py
 
 The app opens http://127.0.0.1:8765 in the browser. The address and port are `host` and `port` in [config.yaml](config.yaml). Add `--no-browser` to skip opening the browser.
 
+## The window
+
+After startup the page has two parts. The left side selects the module, scene, and frame. **完整点云范围** switches to the full point-cloud range, and **量化评估** opens quantitative evaluation. The status line at the bottom shows the current module, scene, frame index, and point count. The right side shows the current frame as a 3D point cloud, colored by Z from purple to yellow. Drag to rotate the view.
+
+![CloudShow main window](screenshot/界面.png)
+
 ## Switch modules
 
 The **模组** dropdown on the left lists the first-level folders under `Data`.
